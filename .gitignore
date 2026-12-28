@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE files
+.vscode/
+
+# Runtime logs and generated data
+logs/*.json
+quarantine/quarantine_log.json
+quarantine/quarantined_files/
+reports/*
+
+# Sensitive files
+.env
+*.key
+*.pem
+
+# OS files
+.DS_Store
+Thumbs.db
